@@ -46,7 +46,7 @@ campos
 Array de campos de la entidad.
 </td>
 <td>
-
+[[Ver sección sobre la definición de campos|campos]]
 </td>
 </tr>
 </tbody>
