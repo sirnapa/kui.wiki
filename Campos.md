@@ -41,7 +41,7 @@ Cuando kGrid está configurado con el tipo tarjeta, las opciones para tipo son:
 * destacado
 * score
 
-##### kGrid y kForm
+###### kGrid y kForm
 Cuando kGrid no es del tipo tarjeta, o si se trata de kForm, las opciones para el atributo tipo son:
 
 * texto (es el tipo por defecto)
