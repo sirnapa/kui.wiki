@@ -16,7 +16,7 @@ El proyecto kUI es una plataforma javascript que incluye grillas (listas), formu
 
 ## Herramientas
 * [[kGrid|kgrid]]
-* [kForm](http://konecta.github.io/kui/example/kform/)
+* [[kForm|kform]]
 
 ## Ejemplos
 Para ejemplos y descargas [acceder a este enlace](http://konecta.github.io/kui/).
