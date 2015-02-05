@@ -53,4 +53,7 @@ id del botón (o clase de los botones) que se utilizarán para hacer submit al f
 
 
 ##### loadComplete
-Función adicional que se llama al terminar la carga de los objetos. 
+Función adicional que se ejecuta al terminar la carga de los objetos. 
+
+##### afterSubmit
+Función adicional que se ejecuta al finalizar la acción definida en [submit](#submit)
