@@ -19,6 +19,8 @@ Es opcional, se utiliza en el tooltip de las validaciones
 ##### requerido
 Es opcional, sirve para validar un campo como requerido. Su valor por defecto es false.
 
+##### oculto
+Es opcional, sirve para ocultar el campo del formulario. Por defecto es false.
 
 ##### simple
 Es opcional, sirve para especificar que no se desea tener icono. Por defecto es true.
