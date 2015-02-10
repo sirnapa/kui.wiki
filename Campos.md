@@ -24,6 +24,7 @@ Es opcional, sirve para ocultar el campo del formulario. Por defecto es false.
 
 ##### simple
 Es opcional, sirve para especificar que no se desea tener icono. Por defecto es true.
+No tiene efecto para los tipos fecha, hora, fecha-hora y combo, éstos siempre tendrán íconos.
 
 
 ##### icono
